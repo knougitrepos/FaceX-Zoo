@@ -1,5 +1,7 @@
 # VGGFace2 Parent부터 4개 헤드의 Origin 평가까지
 
+[Parent → B3 실행 노트북](../reproduction/README.md): clean_v3 E24부터 AdaFace B3 E10(4,255명), Origin/PQ32/PQ64 및 독립 FBCC 평가까지 새 실행을 만드는 경로입니다.
+
 네 노트북은 기본 `RUN_ID="clean_mfn1024_s8972_v3"`를 공유한다. 첫 설정 셀의 `EXECUTE`, `RESUME`, `KEEP_RAW_RESULTS`는 모두 False다. 정식 실행 시 데이터와 모델 루트를 확인하고 해당 단계에서 `EXECUTE=True`로 바꾼다. 결과는 모델 루트의 `facex/clean_ucface/RUN_ID`에 저장한다. v2 중단 기록은 별도 보존한다.
 
 새 Parent 학습 전에 TinyFace를 빠르게 대조하려면 02에서 `PARENT_SOURCE="legacy_parent_wd0"`, `PROBE_DATASETS=["tinyface"]`, `EXECUTE=True`로 실행한다. 해시가 고정된 기존 Parent를 사용해 CosFace 40 epoch를 학습하고 distractor 제외 Rank-1을 기록한다. 이후 01을 실행하고 02에서 `PARENT_SOURCE="clean_parent"`로 같은 조건을 평가하면 두 결과가 한 표에 표시된다.

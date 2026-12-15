@@ -30,3 +30,9 @@ __pycache__/
 **/facex/clean_ucface/*/parent_validation/*.npz
 **/facex/clean_ucface/*/models/*/*/*/*/origin/raw.npz
 **/facex/clean_ucface/*/models/*/*/*/*/probe_origin/raw.npz
+**/facex/clean_ucface/*/vgg_train_list.txt
+**/facex/clean_ucface/*/source_snapshot/
+**/facex/clean_ucface/*/survface_b3_4255/source_snapshot/
+**/facex/clean_ucface/*/parent_reproduction_provenance.interrupted.*.json
+**/facex/clean_ucface/*/survface_b3_4255/handoff.interrupted.*.json
+**/facex/clean_ucface/*/survface_b3_4255/.*.tmp
